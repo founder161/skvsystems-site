@@ -46,7 +46,7 @@ p { margin: 0; max-width: 62ch; }
 .site-head { background: var(--navy); color: var(--on-dark); border-bottom: 1px solid var(--steel); position: sticky; top: 0; z-index: 10; }
 .site-head .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1.5rem; padding-top: 0.75rem; padding-bottom: 0.75rem; }
 .brand { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--on-dark); font-weight: 800; font-stretch: 118%; font-size: 1.12rem; letter-spacing: 0.01em; }
-.brand svg { width: 34px; height: 34px; flex: none; }
+.brand svg { width: 42px; height: 42px; flex: none; }
 .brand small { display: block; font-family: var(--font-mono); font-weight: 400; font-stretch: 100%; font-size: 0.7rem; letter-spacing: 0.16em; color: var(--brass); }
 .nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1.25rem; }
 .nav a { color: var(--on-dark-muted); text-decoration: none; font-size: 0.93rem; font-weight: 500; padding: 0.3rem 0; border-bottom: 2px solid transparent; }
